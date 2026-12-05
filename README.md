@@ -85,27 +85,33 @@ Companies can use VPC Peering to connect application and database servers hosted
 - Bastion Host and SSH access.
 - Network troubleshooting and failure recovery.
 
-## 📂 Repository Structure
+## 📁 Repository Structure
 
 ```text
 AWS-VPC-Peering-Project/
 │
-├── Architecture/
-│   └── AWS-VPC-Peering-Architecture.png
+├── AWS-VPC-Peering/
+│   │
+│   ├── Architecture/
+│   │   └── architecture png.png
+│   │
+│   ├── Documentation/
+│   │   └── Shreyash_Bhagyesh_Sawant_AWS_VPC_Peering_Report the final_compressed.pdf
+│   │
+│   ├── Screenshots/
+│   │   ├── 01-VPC-Configuration/
+│   │   ├── 02-Subnet-Configuration/
+│   │   ├── 03-Internet-Gateway/
+│   │   ├── 04-VPC-Peering/
+│   │   ├── 05-EC2-Instances/
+│   │   ├── 06-Security-Groups/
+│   │   └── 07-Connectivity-Testing/
+│   │
+│   └── Scripts/
+│       ├── README.md
+│       ├── connectivity-test.sh
+│       └── ssh-bastion.sh
 │
-├── Documentation/
-│   └── AWS_VPC_Peering_Project_Report.pdf
-│
-├── Screenshots/
-│   ├── 01-VPC-Configuration/
-│   ├── 02-Subnet-Configuration/
-│   ├── 03-Internet-Gateway/
-│   ├── 04-VPC-Peering/
-│   ├── 05-EC2-Instances/
-│   ├── 06-Security-Groups/
-│   └── 07-Connectivity-Testing/
-│
-├── Configurations/
 ├── README.md
 └── LICENSE
 ```
