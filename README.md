@@ -12,7 +12,8 @@ This project connects two separate AWS Virtual Private Clouds (VPCs) using VPC P
 
 ## 🏗️ Architecture
 
-![AWS VPC Peering Architecture](Architecture/AWS-VPC-Peering-Architecture.png)
+<img width="1672" height="941" alt="architecture png" src="https://github.com/user-attachments/assets/fe32daef-1bfb-4b66-ad56-7c3fc8c27d5d" />
+
 
 | Component | Configuration |
 |---|---|
