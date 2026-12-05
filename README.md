@@ -102,7 +102,7 @@ AWS-VPC-Peering-Project/
 
 For detailed implementation steps, AWS configurations, architecture, and testing evidence:
 
-[**View AWS VPC Peering Project Report (PDF)**]AWS-VPC-Peering/Documentation
+https://drive.google.com/file/d/1EKWSYmSLWcHPNlIJA4yFuqkulQZ_-Sym/view?usp=drive_link
 ## 🚀 Future Scope
 
 - Infrastructure automation using Terraform.
