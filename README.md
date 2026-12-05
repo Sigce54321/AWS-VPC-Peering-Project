@@ -55,6 +55,17 @@ ping -c 4 10.20.1.33
 
 > **Note:** A pre-peering baseline test was not captured.
 
+> ## 🛠️ Scripts & Automation
+
+This project includes supporting Bash scripts to simplify connectivity testing and SSH access through the Bastion Host.
+
+| Script | Purpose |
+|---|---|
+| `connectivity-test.sh` | Tests private network connectivity between EC2 instances using ping. |
+| `ssh-bastion.sh` | Helps connect to a private EC2 instance through the Bastion Host. |
+
+**Note:** These are supporting automation scripts. The AWS infrastructure was configured using the AWS Management Console.
+
 ## 🌍 Real-World Application
 
 Companies can use VPC Peering to connect application and database servers hosted in separate VPCs. This allows them to exchange data privately while using Security Groups to control access. It is useful for organizations that need separate but connected cloud environments.
